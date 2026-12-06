@@ -1,0 +1,6 @@
+{
+  "name": "FOGYPAY",
+  "description": "FOGYPAY — Membership, Referral, Daily Rewards, and Multi-Category Task Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
