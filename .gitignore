@@ -12,3 +12,9 @@ data/
 *.db-wal
 .aistudio/
 uploads/
+bun.lock
+data/
+*.db
+*.db-shm
+*.db-wal
+.aistudio/
